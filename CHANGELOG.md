@@ -6,6 +6,7 @@
 
 ## ⛵ Helm Charts
 
+- feat\(helm\): update chart victoria-metrics-operator \(0.68.2 → 0.69.0\) [\#584](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/584) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart loki \(21.6.3 → 21.6.4\) [\#583](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/583) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart victoria-metrics-k8s-stack \(0.99.0 → 0.99.1\) [\#582](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/582) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart victoria-logs-single \(0.13.13 → 0.13.14\) [\#581](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/581) ([plopoyop](https://github.com/plopoyop))
