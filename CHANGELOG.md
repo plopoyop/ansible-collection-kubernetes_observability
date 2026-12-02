@@ -1,6 +1,6 @@
 # Changelog
 
-## [13.4.1](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.4.1) (2026-12-01)
+## [13.4.1](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.4.1) (2026-12-02)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.4.0...13.4.1)
 
