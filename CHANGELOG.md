@@ -1,8 +1,17 @@
 # Changelog
 
-## [13.4.1](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.4.1) (2026-12-02)
+## [13.5.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.5.0) (2026-12-03)
 
-[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.4.0...13.4.1)
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.4.0...13.5.0)
+
+## ⛵ Helm Charts
+
+- feat\(helm\): update chart grafana \(14.6.1 → 14.7.0\) [\#587](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/587) ([plopoyop](https://github.com/plopoyop))
+- fix\(helm\): update chart opentelemetry-kube-stack \(0.28.0 → 0.28.1\) [\#586](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/586) ([plopoyop](https://github.com/plopoyop))
+
+## ⚙️ Dependencies
+
+- fix\(ci\): update renovatebot/github-action action \(v48.0.0 → v48.0.1\) [\#588](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/588) ([plopoyop](https://github.com/plopoyop))
 
 **Merged pull requests:**
 
