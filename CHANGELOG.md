@@ -1,8 +1,12 @@
 # Changelog
 
-## [13.5.1](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.5.1) (2026-12-08)
+## [13.6.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.6.0) (2026-12-08)
 
-[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.5.0...13.5.1)
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.5.0...13.6.0)
+
+## ⛵ Helm Charts
+
+- feat\(helm\): update chart victoria-metrics-agent \(0.53.0 → 0.54.0\) [\#598](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/598) ([plopoyop](https://github.com/plopoyop))
 
 ## ⚙️ Dependencies
 
