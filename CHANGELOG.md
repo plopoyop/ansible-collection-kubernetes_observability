@@ -1,5 +1,15 @@
 # Changelog
 
+## [13.5.1](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.5.1) (2026-12-08)
+
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.5.0...13.5.1)
+
+## ⚙️ Dependencies
+
+- feat\(container\): update image victoriametrics/vmauth \(v1.157.0 → v1.158.0\) [\#597](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/597) ([plopoyop](https://github.com/plopoyop))
+- feat\(container\): update image victoriametrics/vmalert \(v1.157.0 → v1.158.0\) [\#596](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/596) ([plopoyop](https://github.com/plopoyop))
+- feat\(container\): update image victoriametrics/victoria-metrics \(v1.157.0 → v1.158.0\) [\#595](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/595) ([plopoyop](https://github.com/plopoyop))
+
 ## [13.5.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.5.0) (2026-12-06)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.4.0...13.5.0)
