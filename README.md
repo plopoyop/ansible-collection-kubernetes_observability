@@ -55,7 +55,7 @@ You can call the roles from this collection in your Ansible playbooks as follows
 | vmagent | v0.54.0      | `victoriametrics` / `victoriametrics_vmagent` | [View README](roles/victoriametrics/README.md) |
 | victorialogs single | v0.13.14      | `victorialogs`                                | [View README](roles/victorialogs/README.md) |
 | vmoperator | v0.69.0      | `vmoperator` / `vmoperator_operator`          | [View README](roles/vmoperator/README.md) |
-| vm default rules | v0.100.0      | `vmoperator_default_rules`                    | [View README](roles/vmoperator/README.md) |
+| vm default rules | v0.100.1      | `vmoperator_default_rules`                    | [View README](roles/vmoperator/README.md) |
 
 ### Tags
 
