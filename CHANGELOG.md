@@ -7,6 +7,7 @@
 ## ⛵ Helm Charts
 
 - feat\(helm\): update chart grafana-mcp \(0.41.0 → 0.43.0\) [\#603](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/603) ([plopoyop](https://github.com/plopoyop))
+- fix\(helm\): update chart victoria-metrics-k8s-stack \(0.100.0 → 0.100.1\) [\#601](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/601) ([plopoyop](https://github.com/plopoyop))
 
 ## [13.6.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.6.0) (2026-12-08)
 
