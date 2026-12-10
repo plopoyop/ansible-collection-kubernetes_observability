@@ -8,6 +8,7 @@
 
 - feat\(helm\): update chart jaeger \(4.20.1 → 4.21.0\) [\#604](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/604) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart grafana-mcp \(0.41.0 → 0.43.0\) [\#603](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/603) ([plopoyop](https://github.com/plopoyop))
+- feat\(helm\): update chart grafana \(14.7.1 → 14.8.0\) [\#602](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/602) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart victoria-metrics-k8s-stack \(0.100.0 → 0.100.1\) [\#601](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/601) ([plopoyop](https://github.com/plopoyop))
 
 ## ⚙️ Dependencies
