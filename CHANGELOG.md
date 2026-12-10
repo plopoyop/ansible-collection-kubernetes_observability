@@ -1,11 +1,12 @@
 # Changelog
 
-## [13.7.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.7.0) (2026-12-10)
+## [14.0.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.0.0) (2026-12-10)
 
-[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.6.0...13.7.0)
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.6.0...14.0.0)
 
 ## ⛵ Helm Charts
 
+- feat\(helm\)!: Update chart grafana \(14.7.1 → 15.0.0\) [\#609](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/609) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart jaeger \(4.20.1 → 4.21.0\) [\#604](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/604) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart grafana-mcp \(0.41.0 → 0.43.0\) [\#603](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/603) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart grafana \(14.7.1 → 14.8.0\) [\#602](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/602) ([plopoyop](https://github.com/plopoyop))
