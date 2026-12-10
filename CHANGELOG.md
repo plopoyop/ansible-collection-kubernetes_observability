@@ -6,6 +6,7 @@
 
 ## ⛵ Helm Charts
 
+- feat\(helm\)!: Update chart loki \(21.6.6 → 22.0.0\) [\#610](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/610) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\)!: Update chart grafana \(14.7.1 → 15.0.0\) [\#609](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/609) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart jaeger \(4.20.1 → 4.21.0\) [\#604](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/604) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart grafana-mcp \(0.41.0 → 0.43.0\) [\#603](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/603) ([plopoyop](https://github.com/plopoyop))
