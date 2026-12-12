@@ -28,7 +28,7 @@
         url_username: "admin"
         url_password: "admin"
         force_basic_auth: true
-      register: service_accounts
+      register: grafana_service_accounts_info
 
     - name: "Read 'grafana-mcp-token' Secret."
       kubernetes.core.k8s_info:
@@ -42,6 +42,6 @@
       ansible.builtin.assert:
         that:
           - grafana_mcp_release.status is not defined
-          - service_accounts.json.serviceAccounts | selectattr('name', 'equalto', 'grafana-mcp') | list | length == 0
+          - grafana_service_accounts_info.json.serviceAccounts | selectattr('name', 'equalto', 'grafana-mcp') | list | length == 0
           - grafana_mcp_token_secret.resources | length == 0
         fail_msg: "Disabling the MCP server left the release, the service account or its token behind."

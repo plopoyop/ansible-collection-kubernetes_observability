@@ -9,18 +9,18 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "loki"
-      register: namespace_loki
+      register: loki_namespace_info
       until:
-        - namespace_loki.resources | length > 0
-        - namespace_loki.resources[0].status.phase == "Active"
+        - loki_namespace_info.resources | length > 0
+        - loki_namespace_info.resources[0].status.phase == "Active"
       retries: 30
       delay: 5
 
     - name: "Assert that 'loki' namespace is active."
       ansible.builtin.assert:
         that:
-          - namespace_loki.resources | length > 0
-          - namespace_loki.resources[0].status.phase == "Active"
+          - loki_namespace_info.resources | length > 0
+          - loki_namespace_info.resources[0].status.phase == "Active"
         fail_msg: "Namespace 'loki' is not active."
 
     - name: "Wait for 'loki' statefulset to be deployed."

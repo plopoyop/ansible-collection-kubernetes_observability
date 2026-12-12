@@ -9,18 +9,18 @@
       kubernetes.core.k8s_info:
         kind: "Namespace"
         name: "jaeger"
-      register: namespace_jaeger
+      register: jaeger_namespace_info
       until:
-        - namespace_jaeger.resources | length > 0
-        - namespace_jaeger.resources[0].status.phase == "Active"
+        - jaeger_namespace_info.resources | length > 0
+        - jaeger_namespace_info.resources[0].status.phase == "Active"
       retries: 30
       delay: 5
 
     - name: "Assert that 'jaeger' namespace is active."
       ansible.builtin.assert:
         that:
-          - namespace_jaeger.resources | length > 0
-          - namespace_jaeger.resources[0].status.phase == "Active"
+          - jaeger_namespace_info.resources | length > 0
+          - jaeger_namespace_info.resources[0].status.phase == "Active"
         fail_msg: "Namespace 'jaeger' is not active."
 
     - name: "Wait for 'jaeger' deployment to be deployed."

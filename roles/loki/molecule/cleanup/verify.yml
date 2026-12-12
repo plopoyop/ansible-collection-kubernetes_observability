@@ -9,14 +9,14 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "loki"
-      register: namespace_loki
-      until: namespace_loki.resources | length == 0
+      register: loki_namespace_info
+      until: loki_namespace_info.resources | length == 0
       retries: 30
       delay: 5
 
     - name: "Assert that 'loki' namespace is removed."
       ansible.builtin.assert:
-        that: namespace_loki.resources | length == 0
+        that: loki_namespace_info.resources | length == 0
         fail_msg: "Namespace 'loki' is still present."
 
     - name: "Wait for 'loki' statefulset to be removed."

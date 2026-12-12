@@ -13,12 +13,12 @@
         url_username: "admin"
         url_password: "admin"
         force_basic_auth: true
-      register: service_accounts
+      register: grafana_service_accounts_info
 
     - name: "Assert that service accounts exist with the expected role."
       ansible.builtin.assert:
         that:
-          - (service_accounts.json.serviceAccounts | selectattr('name', 'equalto', item.name) | map(attribute='role') | first | default('')) == item.role
+          - (grafana_service_accounts_info.json.serviceAccounts | selectattr('name', 'equalto', item.name) | map(attribute='role') | first | default('')) == item.role
         fail_msg: "Service account '{{ item.name }}' is missing or has the wrong role."
       loop:
         - {name: "molecule-ro", role: "Viewer"}
@@ -30,7 +30,7 @@
         kind: "Secret"
         name: "{{ item }}"
         namespace: "grafana"
-      register: token_secrets
+      register: grafana_token_secrets
       loop:
         - "molecule-editor-token"
         - "grafana-mcp-token"
@@ -42,7 +42,7 @@
           - item.resources | length == 1
           - "'token' in item.resources[0].data"
         fail_msg: "Token Secret '{{ item.item }}' is missing."
-      loop: "{{ token_secrets.results }}"
+      loop: "{{ grafana_token_secrets.results }}"
       loop_control:
         label: "{{ item.item }}"
       no_log: true
@@ -51,7 +51,7 @@
       ansible.builtin.uri:
         url: "{{ grafana_api_url }}/api/search?limit=1"
         headers:
-          Authorization: "Bearer {{ token_secrets.results[1].resources[0].data.token | b64decode }}"
+          Authorization: "Bearer {{ grafana_token_secrets.results[1].resources[0].data.token | b64decode }}"
         status_code: [200]
       no_log: true
 
