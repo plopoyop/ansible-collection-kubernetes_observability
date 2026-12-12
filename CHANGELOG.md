@@ -1,6 +1,6 @@
 # Changelog
 
-## [14.0.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.0.0) (2026-12-10)
+## [14.0.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.0.0) (2026-12-12)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.6.0...14.0.0)
 
@@ -20,6 +20,7 @@
 **Merged pull requests:**
 
 - feat\(deps\)!: Update devbox packages \(major\) [\#608](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/608) ([plopoyop](https://github.com/plopoyop))
+- feat\(deps\): update devbox packages [\#605](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/605) ([plopoyop](https://github.com/plopoyop))
 
 ## [13.6.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/13.6.0) (2026-12-08)
 
