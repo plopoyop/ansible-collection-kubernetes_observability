@@ -9,18 +9,18 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "grafana"
-      register: namespace_grafana
+      register: grafana_namespace_info
       until:
-        - namespace_grafana.resources | length > 0
-        - namespace_grafana.resources[0].status.phase == "Active"
+        - grafana_namespace_info.resources | length > 0
+        - grafana_namespace_info.resources[0].status.phase == "Active"
       retries: 30
       delay: 5
 
     - name: "Assert that 'grafana' namespace is active."
       ansible.builtin.assert:
         that:
-          - namespace_grafana.resources | length > 0
-          - namespace_grafana.resources[0].status.phase == "Active"
+          - grafana_namespace_info.resources | length > 0
+          - grafana_namespace_info.resources[0].status.phase == "Active"
         fail_msg: "Namespace 'grafana' is not active."
 
     - name: "Wait for 'grafana' deployment to be deployed."

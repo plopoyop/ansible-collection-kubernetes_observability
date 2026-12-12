@@ -9,14 +9,14 @@
       kubernetes.core.k8s_info:
         kind: "Namespace"
         name: "jaeger"
-      register: namespace_jaeger
-      until: namespace_jaeger.resources | length == 0
+      register: jaeger_namespace_info
+      until: jaeger_namespace_info.resources | length == 0
       retries: 30
       delay: 5
 
     - name: "Assert that 'jaeger' namespace is removed."
       ansible.builtin.assert:
-        that: namespace_jaeger.resources | length == 0
+        that: jaeger_namespace_info.resources | length == 0
         fail_msg: "Namespace 'jaeger' is still present."
 
     - name: "Wait for 'jaeger' deployment to be removed."

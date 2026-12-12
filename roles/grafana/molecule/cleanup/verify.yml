@@ -9,14 +9,14 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "grafana"
-      register: namespace_grafana
-      until: namespace_grafana.resources | length == 0
+      register: grafana_namespace_info
+      until: grafana_namespace_info.resources | length == 0
       retries: 30
       delay: 5
 
     - name: "Assert that 'grafana' namespace is removed."
       ansible.builtin.assert:
-        that: namespace_grafana.resources | length == 0
+        that: grafana_namespace_info.resources | length == 0
         fail_msg: "Namespace 'grafana' is still present."
 
     - name: "Wait for 'grafana' deployment to be removed."

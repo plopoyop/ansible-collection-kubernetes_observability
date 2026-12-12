@@ -9,18 +9,18 @@
       kubernetes.core.k8s_info:
         kind: "Namespace"
         name: "victoriametrics"
-      register: namespace_victoriametrics
+      register: vmoperator_namespace_info
       until:
-        - namespace_victoriametrics.resources | length > 0
-        - namespace_victoriametrics.resources[0].status.phase == "Active"
+        - vmoperator_namespace_info.resources | length > 0
+        - vmoperator_namespace_info.resources[0].status.phase == "Active"
       retries: 30
       delay: 5
 
     - name: "Assert that 'victoriametrics' namespace is active."
       ansible.builtin.assert:
         that:
-          - namespace_victoriametrics.resources | length > 0
-          - namespace_victoriametrics.resources[0].status.phase == "Active"
+          - vmoperator_namespace_info.resources | length > 0
+          - vmoperator_namespace_info.resources[0].status.phase == "Active"
         fail_msg: "Namespace 'victoriametrics' is not active."
 
     - name: "Get VictoriaMetrics Operator CRDs."
@@ -48,18 +48,18 @@
         namespace: "victoriametrics"
         label_selectors:
           - "app.kubernetes.io/name=vmalert"
-      register: vmalert_deployment
+      register: vmoperator_vmalert_deployment
       until:
-        - vmalert_deployment.resources | length > 0
-        - vmalert_deployment.resources[0].status.availableReplicas | default(0) >= 1
+        - vmoperator_vmalert_deployment.resources | length > 0
+        - vmoperator_vmalert_deployment.resources[0].status.availableReplicas | default(0) >= 1
       retries: 30
       delay: 5
 
     - name: "Assert that VMAlert is deployed."
       ansible.builtin.assert:
         that:
-          - vmalert_deployment.resources | length > 0
-          - vmalert_deployment.resources[0].status.availableReplicas | default(0) >= 1
+          - vmoperator_vmalert_deployment.resources | length > 0
+          - vmoperator_vmalert_deployment.resources[0].status.availableReplicas | default(0) >= 1
         fail_msg: "VMAlert deployment is not available."
 
     - name: "Wait for single-node storage deployments to be available."
@@ -68,10 +68,10 @@
         kind: "Deployment"
         namespace: "{{ item.namespace }}"
         name: "{{ item.name }}"
-      register: single_deployments
+      register: vmoperator_single_deployments
       until:
-        - single_deployments.resources | length > 0
-        - single_deployments.resources[0].status.availableReplicas | default(0) >= 1
+        - vmoperator_single_deployments.resources | length > 0
+        - vmoperator_single_deployments.resources[0].status.availableReplicas | default(0) >= 1
       retries: 30
       delay: 5
       loop:
@@ -83,10 +83,10 @@
         kind: "PersistentVolumeClaim"
         namespace: "{{ item.namespace }}"
         name: "{{ item.name }}"
-      register: single_pvc
+      register: vmoperator_single_pvc
       until:
-        - single_pvc.resources | length > 0
-        - single_pvc.resources[0].status.phase == "Bound"
+        - vmoperator_single_pvc.resources | length > 0
+        - vmoperator_single_pvc.resources[0].status.phase == "Bound"
       retries: 30
       delay: 5
       loop:
