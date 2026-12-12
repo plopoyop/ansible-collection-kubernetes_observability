@@ -23,7 +23,7 @@
     chart_version: "{{ vmoperator_chart_version }}"
     state: "present"
     wait: true
-    wait_timeout: "5m"
+    timeout: "5m"
     values: >-
       {{
         (lookup('ansible.builtin.template', 'vm_operator_helm_values.yml.j2') | ansible.builtin.from_yaml)
