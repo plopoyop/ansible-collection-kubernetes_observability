@@ -69,7 +69,7 @@ Opentelemetry chart version
 #### Default value
 
 ```YAML
-opentelemetry_chart_version: 0.29.0
+opentelemetry_chart_version: 0.29.1
 ```
 
 ### opentelemetry_cleanup_job_image_repository
