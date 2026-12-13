@@ -25,6 +25,7 @@
 
 **Merged pull requests:**
 
+- fix\(deps\): update ansible-lint \(26.11.0 → 26.11.1\) [\#612](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/612) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\)!: Update devbox packages \(major\) [\#608](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/608) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\): update devbox packages [\#605](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/605) ([plopoyop](https://github.com/plopoyop))
 
