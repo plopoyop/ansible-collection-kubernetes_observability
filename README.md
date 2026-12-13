@@ -49,7 +49,7 @@ You can call the roles from this collection in your Ansible playbooks as follows
 | grafana | v15.0.0      | `grafana`                                     | [View README](roles/grafana/README.md) |
 | grafana mcp | v0.45.0      | `grafana` / `grafana_mcp`                     | [View README](roles/grafana/README.md) |
 | jaeger | v4.21.0      | `jaeger`                                      | [View README](roles/jaeger/README.md) |
-| opentelemetry k8s stack | v0.29.0      | `opentelemetry`                               | [View README](roles/opentelemetry/README.md) |
+| opentelemetry k8s stack | v0.29.1      | `opentelemetry`                               | [View README](roles/opentelemetry/README.md) |
 | loki | v22.0.1      | `loki`                                        | [View README](roles/loki/README.md) |
 | victoriametrics single | v0.53.0      | `victoriametrics` / `victoriametrics_single`  | [View README](roles/victoriametrics/README.md) |
 | vmagent | v0.54.0      | `victoriametrics` / `victoriametrics_vmagent` | [View README](roles/victoriametrics/README.md) |
