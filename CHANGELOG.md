@@ -6,6 +6,7 @@
 
 ## ⛵ Helm Charts
 
+- fix\(helm\): update chart opentelemetry-kube-stack \(0.29.0 → 0.29.1\) [\#617](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/617) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart grafana-mcp \(0.44.0 → 0.45.0\) [\#616](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/616) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart victoria-metrics-k8s-stack \(0.100.1 → 0.100.2\) [\#615](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/615) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart victoria-logs-single \(0.13.14 → 0.13.15\) [\#614](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/614) ([plopoyop](https://github.com/plopoyop))
