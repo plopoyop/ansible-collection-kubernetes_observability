@@ -26,6 +26,7 @@
 
 **Merged pull requests:**
 
+- feat\(deps\): update python314packages.ansible \(15.0.0 → 15.1.0\) [\#618](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/618) ([plopoyop](https://github.com/plopoyop))
 - fix\(deps\): update ansible-lint \(26.11.0 → 26.11.1\) [\#612](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/612) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\)!: Update devbox packages \(major\) [\#608](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/608) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\): update devbox packages [\#605](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/605) ([plopoyop](https://github.com/plopoyop))
