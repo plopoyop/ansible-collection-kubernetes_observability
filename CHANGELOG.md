@@ -1,5 +1,13 @@
 # Changelog
 
+## [14.0.1](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.0.1) (2026-12-14)
+
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.0.0...14.0.1)
+
+**Merged pull requests:**
+
+- fix\(opentelemetry\): pass CRD URL to lookup without embedded template [\#619](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/619) ([plopoyop](https://github.com/plopoyop))
+
 ## [14.0.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.0.0) (2026-12-13)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/13.6.0...14.0.0)
