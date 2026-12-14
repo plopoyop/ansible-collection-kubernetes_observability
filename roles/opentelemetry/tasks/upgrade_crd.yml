@@ -12,7 +12,7 @@
     state: "patched"
     force: true
     apply: true
-    definition: "{{ lookup('ansible.builtin.url', '{{ opentelemetry_current_crd }}', split_lines=false) }}"
+    definition: "{{ lookup('ansible.builtin.url', opentelemetry_current_crd, split_lines=false) }}"
     namespace: "{{ opentelemetry_namespace }}"
   register: opentelemetry_current_crd_apply_results
   retries: 3
