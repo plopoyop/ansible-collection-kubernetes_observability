@@ -1,8 +1,12 @@
 # Changelog
 
-## [14.0.1](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.0.1) (2026-12-14)
+## [14.1.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.1.0) (2026-12-16)
 
-[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.0.0...14.0.1)
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.0.0...14.1.0)
+
+## ⛵ Helm Charts
+
+- feat\(helm\): update chart loki \(22.0.1 → 22.1.1\) [\#620](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/620) ([plopoyop](https://github.com/plopoyop))
 
 **Merged pull requests:**
 
