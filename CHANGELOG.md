@@ -10,6 +10,7 @@
 
 **Merged pull requests:**
 
+- fix\(deps\): update devbox packages [\#621](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/621) ([plopoyop](https://github.com/plopoyop))
 - fix\(opentelemetry\): pass CRD URL to lookup without embedded template [\#619](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/619) ([plopoyop](https://github.com/plopoyop))
 
 ## [14.0.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.0.0) (2026-12-13)
