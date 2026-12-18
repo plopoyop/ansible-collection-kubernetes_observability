@@ -1,5 +1,13 @@
 # Changelog
 
+## [14.1.1](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.1.1) (2026-12-18)
+
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.1.0...14.1.1)
+
+## ⚙️ Dependencies
+
+- fix\(ci\): update renovatebot/github-action action \(v48.0.2 → v48.0.3\) [\#622](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/622) ([plopoyop](https://github.com/plopoyop))
+
 ## [14.1.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.1.0) (2026-12-16)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.0.0...14.1.0)
