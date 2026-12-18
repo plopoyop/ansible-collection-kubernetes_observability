@@ -1,8 +1,12 @@
 # Changelog
 
-## [14.1.1](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.1.1) (2026-12-18)
+## [14.2.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.2.0) (2026-12-18)
 
-[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.1.0...14.1.1)
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.1.0...14.2.0)
+
+## ⛵ Helm Charts
+
+- feat\(helm\): update chart grafana \(15.0.0 → 15.3.0\) [\#623](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/623) ([plopoyop](https://github.com/plopoyop))
 
 ## ⚙️ Dependencies
 
