@@ -371,7 +371,7 @@ Grafana MCP chart version
 #### Default value
 
 ```YAML
-grafana_mcp_chart_version: 0.45.0
+grafana_mcp_chart_version: 0.47.0
 ```
 
 ### grafana_mcp_deployment_name
