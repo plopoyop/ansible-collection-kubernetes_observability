@@ -1,6 +1,6 @@
 # Changelog
 
-## [14.2.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.2.0) (2026-12-20)
+## [14.2.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.2.0) (2026-12-22)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.1.0...14.2.0)
 
@@ -16,6 +16,7 @@
 
 ## ⚙️ Dependencies
 
+- feat\(container\): update image victoriametrics/vmauth \(v1.158.0 → v1.159.0\) [\#632](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/632) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v48.0.2 → v48.0.3\) [\#622](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/622) ([plopoyop](https://github.com/plopoyop))
 
 ## [14.1.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.1.0) (2026-12-16)
