@@ -1,11 +1,12 @@
 # Changelog
 
-## [14.2.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.2.0) (2026-12-22)
+## [14.2.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.2.0) (2026-12-23)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.1.0...14.2.0)
 
 ## ⛵ Helm Charts
 
+- feat\(helm\): update chart victoria-metrics-single \(0.53.0 → 0.54.0\) [\#636](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/636) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart loki \(22.4.0 → 22.6.0\) [\#629](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/629) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart grafana-mcp \(0.45.0 → 0.47.0\) [\#628](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/628) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart grafana \(15.4.0 → 15.5.0\) [\#627](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/627) ([plopoyop](https://github.com/plopoyop))
