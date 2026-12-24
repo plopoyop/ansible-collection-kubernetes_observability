@@ -52,7 +52,7 @@ You can call the roles from this collection in your Ansible playbooks as follows
 | opentelemetry k8s stack | v0.29.1      | `opentelemetry`                               | [View README](roles/opentelemetry/README.md) |
 | loki | v22.6.0      | `loki`                                        | [View README](roles/loki/README.md) |
 | victoriametrics single | v0.54.0      | `victoriametrics` / `victoriametrics_single`  | [View README](roles/victoriametrics/README.md) |
-| vmagent | v0.54.0      | `victoriametrics` / `victoriametrics_vmagent` | [View README](roles/victoriametrics/README.md) |
+| vmagent | v0.55.0      | `victoriametrics` / `victoriametrics_vmagent` | [View README](roles/victoriametrics/README.md) |
 | victorialogs single | v0.13.15      | `victorialogs`                                | [View README](roles/victorialogs/README.md) |
 | vmoperator | v0.69.0      | `vmoperator` / `vmoperator_operator`          | [View README](roles/vmoperator/README.md) |
 | vm default rules | v0.101.0      | `vmoperator_default_rules`                    | [View README](roles/vmoperator/README.md) |
