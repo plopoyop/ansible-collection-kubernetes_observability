@@ -23,6 +23,7 @@
 
 ## ⚙️ Dependencies
 
+- fix\(ci\): update renovatebot/github-action action \(v48.0.3 → v48.0.4\) [\#637](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/637) ([plopoyop](https://github.com/plopoyop))
 - feat\(container\): update image victoriametrics/vmauth \(v1.158.0 → v1.159.0\) [\#632](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/632) ([plopoyop](https://github.com/plopoyop))
 - feat\(container\): update image victoriametrics/vmalert \(v1.158.0 → v1.159.0\) [\#631](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/631) ([plopoyop](https://github.com/plopoyop))
 - feat\(container\): update image victoriametrics/victoria-metrics \(v1.158.0 → v1.159.0\) [\#630](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/630) ([plopoyop](https://github.com/plopoyop))
