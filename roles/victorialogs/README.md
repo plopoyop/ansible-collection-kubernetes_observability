@@ -69,7 +69,7 @@ VictoriaLogs single chart version
 #### Default value
 
 ```YAML
-victorialogs_chart_version: 0.13.15
+victorialogs_chart_version: 0.13.16
 ```
 
 ### victorialogs_deployment_name
