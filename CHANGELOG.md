@@ -34,6 +34,10 @@
 - feat\(container\): update image victoriametrics/victoria-metrics \(v1.158.0 → v1.159.0\) [\#630](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/630) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v48.0.2 → v48.0.3\) [\#622](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/622) ([plopoyop](https://github.com/plopoyop))
 
+**Merged pull requests:**
+
+- fix\(deps\): update prek \(0.6.1 → 0.6.2\) [\#642](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/642) ([plopoyop](https://github.com/plopoyop))
+
 ## [14.1.0](https://github.com/plopoyop/ansible-collection-kubernetes_observability/tree/14.1.0) (2026-12-16)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_observability/compare/14.0.0...14.1.0)
