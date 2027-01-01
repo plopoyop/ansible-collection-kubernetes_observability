@@ -9,6 +9,7 @@
 - feat\(helm\): update chart victoria-metrics-k8s-stack \(0.101.0 → 0.102.0\) [\#647](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/647) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart loki \(22.6.1 → 22.8.1\) [\#646](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/646) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart grafana-mcp \(0.47.2 → 0.48.0\) [\#645](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/645) ([plopoyop](https://github.com/plopoyop))
+- fix\(helm\): update chart victoria-logs-single \(0.13.15 → 0.13.16\) [\#643](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/643) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart grafana-mcp \(0.47.0 → 0.47.2\) [\#641](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/641) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart loki \(22.6.0 → 22.6.1\) [\#640](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/640) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart grafana \(15.5.3 → 15.5.4\) [\#639](https://github.com/plopoyop/ansible-collection-kubernetes_observability/pull/639) ([plopoyop](https://github.com/plopoyop))
