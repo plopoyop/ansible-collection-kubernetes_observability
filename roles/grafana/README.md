@@ -130,7 +130,7 @@ Grafana chart version
 #### Default value
 
 ```YAML
-grafana_chart_version: 15.5.4
+grafana_chart_version: 15.7.1
 ```
 
 ### grafana_dashboard_providers
