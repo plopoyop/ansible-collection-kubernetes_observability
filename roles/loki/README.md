@@ -78,7 +78,7 @@ Grafana chart version
 #### Default value
 
 ```YAML
-loki_chart_version: 22.6.1
+loki_chart_version: 22.8.1
 ```
 
 ### loki_deployment_mode
